@@ -1,0 +1,38 @@
+{
+  "name": "lazyscan",
+  "version": "0.1.0",
+  "description": "Find unfinished code that AI assistants leave behind: \"rest of the code unchanged\", placeholder returns, fake data, empty catch blocks.",
+  "type": "module",
+  "bin": {
+    "lazyscan": "bin/lazyscan.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "cli",
+    "linter",
+    "code-quality",
+    "coding-agent",
+    "claude-code",
+    "placeholder",
+    "todo",
+    "ci"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/lazyscan.git"
+  }
+}
